@@ -197,7 +197,8 @@ CATEGORIES = {
         "loan app": 2, "investment scam": 2, "trading scam": 2, "sextortion": 3,
         "part-time job": 1, "task scam": 2, "fake app": 1, "mule account": 2,
         "kyc update": 1, "courier scam": 2, "cyber criminals": 2, "duped": 1,
-        "lost rs": 1, "loses rs": 1, "apk": 2, "trading app": 2, "fake trading": 3,
+        "lost rs": 1, "loses rs": 1, "poorer by": 2, "cheated": 2, "cheating": 2, "duped of": 2,
+        "crypto exchange": 2, "fake crypto": 3, "crypto fraud": 3, "crypto scam": 3, "ponzi": 3, "apk": 2, "trading app": 2, "fake trading": 3,
         "fake investment": 2, "malicious link": 2, "fake link": 2, "fraudsters": 2,
         "voice clone": 3, "deepfake": 3, "betting app": 2, "file fraud": 1,
     },
@@ -214,7 +215,7 @@ CATEGORIES = {
         "clash": 2, "riot": 3, "stone pelting": 3, "communal": 3,
         "protest": 1, "bandh": 2, "dharna": 1, "section 163": 2,
         "prohibitory orders": 2, "lathi charge": 2, "mob": 2, "tension": 1,
-        "bomb threat": 3, "hoax": 2, "threat email": 2,
+        "bomb threat": 3, "hoax": 2, "threat email": 2, "alleged attack": 2, "attack on officials": 3, "attack on police": 3, "assault on": 2,
     },
     "Violent crime": {
         "murder": 3, "murdered": 3, "killed": 2, "stabbed": 2, "attack": 1,
@@ -231,6 +232,7 @@ CATEGORIES = {
     "Road accidents": {
         "road accident": 3, "road accidents": 3, "hit-and-run": 3, "hit and run": 3, "accident": 1,
         "collided": 2, "rammed": 2, "overturned": 2, "fatal": 1, "drunk driving": 3, "drunken driving": 3,
+        "overturns": 2, "overturn": 2, "bus overturns": 3, "students injured": 1, "injured as": 1,
         "killed in accident": 3, "dies in road": 3, "road mishap": 3, "injured in road": 3, "mishap": 1, "run over": 2, "lorry": 2, "truck": 1, "motorcycle": 2,
         "two-wheeler": 1, "bike": 1, "pillion": 2, "rash driving": 3, "collision": 2, "hits motorcycle": 3,
         "hits bike": 3, "lorry hits": 3, "bus hits": 3, "car hits": 3, "rams": 2, "speeding": 2,
@@ -241,7 +243,7 @@ CATEGORIES = {
         "she teams": 1, "eve teasing": 2,
     },
     "Smuggling & illegal trade": {
-        "red sanders": 3, "smuggling": 2, "smuggled": 2, "pds rice": 2,
+        "red sanders": 3, "smuggling": 2, "smuggled": 2, "pds rice": 2, "tonnes of rice": 2, "quintals of rice": 2, "ration rice": 2, "illegal stock": 2, "hoarding": 1,
         "gold seized": 2, "illicit liquor": 2, "sand mining": 2, "hawala": 3,
         "counterfeit": 2, "fake currency": 3, "fake note": 3, "fake notes": 3, "gutka": 1, "poaching": 2,
     },

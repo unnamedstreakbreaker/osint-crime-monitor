@@ -249,3 +249,19 @@ class WeeklyTests(unittest.TestCase):
         self.assertTrue(rows["Road accidents"]["trivial"])
         self.assertEqual(rep["city_summary"]["inside"], 2)
         self.assertIn("2 of 2", markdown(rep))
+
+
+class CoverageRegressionTests(unittest.TestCase):
+    """Real Vizag stories from 26 Nov - 1 Dec that the first rules missed, and non-crime that must stay out."""
+    def test_missed_incidents_now_counted(self):
+        for t, cat in [("Fake crypto exchange leaves Vizag youngsters poorer by Rs 40 lakh", "Cyber fraud"),
+                       ("School bus overturns at Kailasagiri in Visakhapatnam; several students injured", "Road accidents"),
+                       ("Officials seize 69 tonnes of rice from Swiggy Instamart warehouse in Vizag", "Smuggling & illegal trade"),
+                       ("Action sought over alleged attack on revenue officials in Visakhapatnam", "Law and order")]:
+            self.assertEqual(classify(item(t)).categories[:1], [cat], t)
+
+    def test_non_crime_stays_out(self):
+        for t in ["Vizag Marathon 2026: 11,000 Runners Hit Beach Road", "India attack on Australia bowling in Vizag ODI",
+                  "Collector warns traders against hoarding, price manipulation of essentials",
+                  "Simhachalam temple to strictly enforce dress code from December 1"]:
+            self.assertEqual(classify(item(t)).categories, [], t)
